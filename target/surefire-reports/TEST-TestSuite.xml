@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="23.36" tests="10" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\srivi\eclipse-workspace\PetStoreAutomationRestAssured\target\test-classes;C:\Users\srivi\eclipse-workspace\PetStoreAutomationRestAssured\target\classes;C:\Users\srivi\.m2\repository\io\rest-assured\rest-assured\7.0.0\rest-assured-7.0.0.jar;C:\Users\srivi\.m2\repository\io\rest-assured\http-client-jdk\7.0.0\http-client-jdk-7.0.0.jar;C:\Users\srivi\.m2\repository\org\hamcrest\hamcrest\3.0\hamcrest-3.0.jar;C:\Users\srivi\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\srivi\.m2\repository\io\rest-assured\rest-assured-common\7.0.0\rest-assured-common-7.0.0.jar;C:\Users\srivi\.m2\repository\net\datafaker\datafaker\2.4.2\datafaker-2.4.2.jar;C:\Users\srivi\.m2\repository\org\yaml\snakeyaml\2.3\snakeyaml-2.3.jar;C:\Users\srivi\.m2\repository\com\github\curious-odd-man\rgxgen\2.0\rgxgen-2.0.jar;C:\Users\srivi\.m2\repository\com\googlecode\libphonenumber\libphonenumber\8.13.50\libphonenumber-8.13.50.jar;C:\Users\srivi\.m2\repository\org\json\json\20260814\json-20260814.jar;C:\Users\srivi\.m2\repository\io\rest-assured\xml-path-gpath\7.0.0\xml-path-gpath-7.0.0.jar;C:\Users\srivi\.m2\repository\org\apache\groovy\groovy-xml\5.1.3\groovy-xml-5.1.3.jar;C:\Users\srivi\.m2\repository\org\apache\groovy\groovy\5.1.3\groovy-5.1.3.jar;C:\Users\srivi\.m2\repository\org\apache\commons\commons-lang3\3.21.0\commons-lang3-3.21.0.jar;C:\Users\srivi\.m2\repository\io\rest-assured\json-schema-validator\7.0.0\json-schema-validator-7.0.0.jar;C:\Users\srivi\.m2\repository\com\networknt\json-schema-validator\3.0.9\json-schema-validator-3.0.9.jar;C:\Users\srivi\.m2\repository\com\ethlo\time\itu\1.17.0\itu-1.17.0.jar;C:\Users\srivi\.m2\repository\io\rest-assured\json-path-jayway\7.0.0\json-path-jayway-7.0.0.jar;C:\Users\srivi\.m2\repository\com\jayway\jsonpath\json-path\3.0.0\json-path-3.0.0.jar;C:\Users\srivi\.m2\repository\net\minidev\json-smart\2.6.0\json-smart-2.6.0.jar;C:\Users\srivi\.m2\repository\net\minidev\accessors-smart\2.6.0\accessors-smart-2.6.0.jar;C:\Users\srivi\.m2\repository\org\ow2\asm\asm\9.7.1\asm-9.7.1.jar;C:\Users\srivi\.m2\repository\io\rest-assured\json-path-gpath\7.0.0\json-path-gpath-7.0.0.jar;C:\Users\srivi\.m2\repository\org\apache\groovy\groovy-json\5.1.3\groovy-json-5.1.3.jar;C:\Users\srivi\.m2\repository\org\testng\testng\7.12.0\testng-7.12.0.jar;C:\Users\srivi\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\srivi\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\srivi\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\srivi\.m2\repository\org\apache\poi\poi\6.0.0\poi-6.0.0.jar;C:\Users\srivi\.m2\repository\commons-codec\commons-codec\1.23.0\commons-codec-1.23.0.jar;C:\Users\srivi\.m2\repository\org\apache\commons\commons-collections4\4.6.0\commons-collections4-4.6.0.jar;C:\Users\srivi\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\srivi\.m2\repository\commons-io\commons-io\2.22.0\commons-io-2.22.0.jar;C:\Users\srivi\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\srivi\.m2\repository\org\apache\poi\poi-ooxml\6.0.0\poi-ooxml-6.0.0.jar;C:\Users\srivi\.m2\repository\org\apache\poi\poi-ooxml-lite\6.0.0\poi-ooxml-lite-6.0.0.jar;C:\Users\srivi\.m2\repository\org\apache\xmlbeans\xmlbeans\5.4.1\xmlbeans-5.4.1.jar;C:\Users\srivi\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\srivi\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\srivi\.m2\repository\tools\jackson\core\jackson-databind\3.0.0\jackson-databind-3.0.0.jar;C:\Users\srivi\.m2\repository\tools\jackson\core\jackson-core\3.0.0\jackson-core-3.0.0.jar;C:\Users\srivi\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\3.0-rc5\jackson-annotations-3.0-rc5.jar;C:\Users\srivi\.m2\repository\tech\grasshopper\extent-allure-rest-assured\1.0.1\extent-allure-rest-assured-1.0.1.jar;C:\Users\srivi\.m2\repository\io\qameta\allure\allure-rest-assured\2.17.3\allure-rest-assured-2.17.3.jar;C:\Users\srivi\.m2\repository\io\qameta\allure\allure-attachments\2.17.3\allure-attachments-2.17.3.jar;C:\Users\srivi\.m2\repository\io\qameta\allure\allure-java-commons\2.17.3\allure-java-commons-2.17.3.jar;C:\Users\srivi\.m2\repository\io\qameta\allure\allure-model\2.17.3\allure-model-2.17.3.jar;C:\Users\srivi\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\srivi\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\srivi\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\srivi\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\srivi\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\srivi\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\srivi\.m2\repository\org\apache\logging\log4j\log4j-api\2.26.1\log4j-api-2.26.1.jar;C:\Users\srivi\.m2\repository\org\apache\logging\log4j\log4j-core\2.26.1\log4j-core-2.26.1.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\srivi\AppData\Local\Temp\surefire14885481101338837619\surefirebooter-20261214163951360_3.jar C:\Users\srivi\AppData\Local\Temp\surefire14885481101338837619 2026-12-14T16-39-49_115-jvmRun1 surefire-20261214163951360_1tmp surefire_0-20261214163951360_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\srivi\eclipse-workspace\PetStoreAutomationRestAssured\target\test-classes;C:\Users\srivi\eclipse-workspace\PetStoreAutomationRestAssured\target\classes;C:\Users\srivi\.m2\repository\io\rest-assured\rest-assured\7.0.0\rest-assured-7.0.0.jar;C:\Users\srivi\.m2\repository\io\rest-assured\http-client-jdk\7.0.0\http-client-jdk-7.0.0.jar;C:\Users\srivi\.m2\repository\org\hamcrest\hamcrest\3.0\hamcrest-3.0.jar;C:\Users\srivi\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\srivi\.m2\repository\io\rest-assured\rest-assured-common\7.0.0\rest-assured-common-7.0.0.jar;C:\Users\srivi\.m2\repository\net\datafaker\datafaker\2.4.2\datafaker-2.4.2.jar;C:\Users\srivi\.m2\repository\org\yaml\snakeyaml\2.3\snakeyaml-2.3.jar;C:\Users\srivi\.m2\repository\com\github\curious-odd-man\rgxgen\2.0\rgxgen-2.0.jar;C:\Users\srivi\.m2\repository\com\googlecode\libphonenumber\libphonenumber\8.13.50\libphonenumber-8.13.50.jar;C:\Users\srivi\.m2\repository\org\json\json\20260814\json-20260814.jar;C:\Users\srivi\.m2\repository\io\rest-assured\xml-path-gpath\7.0.0\xml-path-gpath-7.0.0.jar;C:\Users\srivi\.m2\repository\org\apache\groovy\groovy-xml\5.1.3\groovy-xml-5.1.3.jar;C:\Users\srivi\.m2\repository\org\apache\groovy\groovy\5.1.3\groovy-5.1.3.jar;C:\Users\srivi\.m2\repository\org\apache\commons\commons-lang3\3.21.0\commons-lang3-3.21.0.jar;C:\Users\srivi\.m2\repository\io\rest-assured\json-schema-validator\7.0.0\json-schema-validator-7.0.0.jar;C:\Users\srivi\.m2\repository\com\networknt\json-schema-validator\3.0.9\json-schema-validator-3.0.9.jar;C:\Users\srivi\.m2\repository\com\ethlo\time\itu\1.17.0\itu-1.17.0.jar;C:\Users\srivi\.m2\repository\io\rest-assured\json-path-jayway\7.0.0\json-path-jayway-7.0.0.jar;C:\Users\srivi\.m2\repository\com\jayway\jsonpath\json-path\3.0.0\json-path-3.0.0.jar;C:\Users\srivi\.m2\repository\net\minidev\json-smart\2.6.0\json-smart-2.6.0.jar;C:\Users\srivi\.m2\repository\net\minidev\accessors-smart\2.6.0\accessors-smart-2.6.0.jar;C:\Users\srivi\.m2\repository\org\ow2\asm\asm\9.7.1\asm-9.7.1.jar;C:\Users\srivi\.m2\repository\io\rest-assured\json-path-gpath\7.0.0\json-path-gpath-7.0.0.jar;C:\Users\srivi\.m2\repository\org\apache\groovy\groovy-json\5.1.3\groovy-json-5.1.3.jar;C:\Users\srivi\.m2\repository\org\testng\testng\7.12.0\testng-7.12.0.jar;C:\Users\srivi\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\srivi\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\srivi\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\srivi\.m2\repository\org\apache\poi\poi\6.0.0\poi-6.0.0.jar;C:\Users\srivi\.m2\repository\commons-codec\commons-codec\1.23.0\commons-codec-1.23.0.jar;C:\Users\srivi\.m2\repository\org\apache\commons\commons-collections4\4.6.0\commons-collections4-4.6.0.jar;C:\Users\srivi\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\srivi\.m2\repository\commons-io\commons-io\2.22.0\commons-io-2.22.0.jar;C:\Users\srivi\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\srivi\.m2\repository\org\apache\poi\poi-ooxml\6.0.0\poi-ooxml-6.0.0.jar;C:\Users\srivi\.m2\repository\org\apache\poi\poi-ooxml-lite\6.0.0\poi-ooxml-lite-6.0.0.jar;C:\Users\srivi\.m2\repository\org\apache\xmlbeans\xmlbeans\5.4.1\xmlbeans-5.4.1.jar;C:\Users\srivi\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\srivi\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\srivi\.m2\repository\tools\jackson\core\jackson-databind\3.0.0\jackson-databind-3.0.0.jar;C:\Users\srivi\.m2\repository\tools\jackson\core\jackson-core\3.0.0\jackson-core-3.0.0.jar;C:\Users\srivi\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\3.0-rc5\jackson-annotations-3.0-rc5.jar;C:\Users\srivi\.m2\repository\tech\grasshopper\extent-allure-rest-assured\1.0.1\extent-allure-rest-assured-1.0.1.jar;C:\Users\srivi\.m2\repository\io\qameta\allure\allure-rest-assured\2.17.3\allure-rest-assured-2.17.3.jar;C:\Users\srivi\.m2\repository\io\qameta\allure\allure-attachments\2.17.3\allure-attachments-2.17.3.jar;C:\Users\srivi\.m2\repository\io\qameta\allure\allure-java-commons\2.17.3\allure-java-commons-2.17.3.jar;C:\Users\srivi\.m2\repository\io\qameta\allure\allure-model\2.17.3\allure-model-2.17.3.jar;C:\Users\srivi\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\srivi\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\srivi\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\srivi\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\srivi\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\srivi\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\srivi\.m2\repository\org\apache\logging\log4j\log4j-api\2.26.1\log4j-api-2.26.1.jar;C:\Users\srivi\.m2\repository\org\apache\logging\log4j\log4j-core\2.26.1\log4j-core-2.26.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\srivi"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-11-17"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\srivi\eclipse-workspace\PetStoreAutomationRestAssured"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\srivi\AppData\Local\Temp\surefire14885481101338837619\surefirebooter-20261214163951360_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.13.1+2-LTS"/>
+    <property name="user.name" value="srivi"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.13.1+2"/>
+    <property name="localRepository" value="C:\Users\srivi\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\srivi\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.13.1"/>
+    <property name="user.dir" value="C:\Users\srivi\eclipse-workspace\PetStoreAutomationRestAssured"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files\Java\jdk-17\bin;C:\Users\srivi\Documents\apache-maven-3.8.4-bin\apache-maven-3.8.4\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\platform-tools;C:\apache-maven-3.10.3\bin;C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot\bin;C:\Users\srivi\AppData\Local\Microsoft\WindowsApps;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.13.1+2-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testPostUser" classname="api.test.UserTests" time="4.632">
+    <system-out><![CDATA[HTTP/1.1 200 OK
+access-control-allow-headers: Content-Type, api_key, Authorization
+access-control-allow-methods: GET, POST, DELETE, PUT
+access-control-allow-origin: *
+connection: keep-alive
+content-type: application/json
+date: Mon, 14 Dec 2026 11:10:04 GMT
+server: Jetty(9.2.9.v20150224)
+transfer-encoding: chunked
+
+{
+    "code": 200,
+    "type": "unknown",
+    "message": "1864116663"
+}
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="testGetUserByName" classname="api.test.UserTests" time="0.265">
+    <system-out><![CDATA[HTTP/1.1 200 OK
+access-control-allow-headers: Content-Type, api_key, Authorization
+access-control-allow-methods: GET, POST, DELETE, PUT
+access-control-allow-origin: *
+connection: keep-alive
+content-type: application/json
+date: Mon, 14 Dec 2026 11:10:04 GMT
+server: Jetty(9.2.9.v20150224)
+transfer-encoding: chunked
+
+{
+    "id": 1864116663,
+    "username": "lashell.reichel",
+    "firstName": "Stephane",
+    "lastName": "Crooks",
+    "email": "willie.sanford@example.com",
+    "password": "01q06y9",
+    "phone": "(228) 828-6920",
+    "userStatus": 0
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testUpdateUserByName" classname="api.test.UserTests" time="0.54">
+    <system-out><![CDATA[{
+    "code": 200,
+    "type": "unknown",
+    "message": "1864116663"
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testDeleteUserByName" classname="api.test.UserTests" time="0.777"/>
+  <testcase name="testPostuser[1010, testuser1, John, Canedy, a@gmail.com, test@1, 1234567897](1)" classname="api.test.DDTests" time="0.769"/>
+  <testcase name="testPostuser[1020, testuser2, Kim, Kom, b@gmail.com, test@2, 1234567897](2)" classname="api.test.DDTests" time="0.781"/>
+  <testcase name="testPostuser[1030, testuser3, Smith, Steve, c@gmail.com, test@3, 1234567897](3)" classname="api.test.DDTests" time="0.747"/>
+  <testcase name="testDeleteUserByName[testuser1](1)" classname="api.test.DDTests" time="0.768"/>
+  <testcase name="testDeleteUserByName[testuser2](2)" classname="api.test.DDTests" time="0.743"/>
+  <testcase name="testDeleteUserByName[testuser3](3)" classname="api.test.DDTests" time="0.756"/>
+</testsuite>
